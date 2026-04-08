@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>العقارات | طشّة الأردن</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">طشّة <span>الأردن</span></a>
+        <button class="mobile-toggle" id="mobileToggle">☰</button>
+        <nav class="nav" id="mainNav">
+          <a href="index.html" data-nav>الرئيسية</a>
+          <a href="properties.html" data-nav>العقارات</a>
+          <a href="bookings.html" data-nav>الحجوزات</a>
+          <a href="owner-dashboard.html" data-nav>لوحة المالك</a>
+          <a href="login.html" data-nav>تسجيل الدخول</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="breadcrumb"><a href="index.html">الرئيسية</a><span>/</span><span>العقارات</span></div>
+          <div class="section-head align-right" style="margin-bottom:18px;max-width:none;">
+            <span class="section-kicker">كل العقارات</span>
+            <h1 style="font-size:2.4rem;">استكشف جميع العقارات المتاحة داخل النسخة التجريبية</h1>
+            <p>فلترة متقدمة، مفضلة، بحث نصي، وفرز بحسب السعر أو الأعلى تقييمًا.</p>
+          </div>
+          <div class="search-banner">يمكنك الوصول مباشرة إلى صفحة أي عقار، أو حفظه في المفضلة، أو تنفيذ حجز تجريبي.</div>
+          <div class="filters glass">
+            <div class="filter-grid">
+              <label>بحث نصي<input id="searchInput" placeholder="ابحث بالاسم أو المدينة أو نوع العقار" /></label>
+              <label>المدينة<select id="cityFilter"><option value="all">الكل</option></select></label>
+              <label>النوع<select id="typeFilter"><option value="all">الكل</option><option>مزرعة</option><option>شاليه</option><option>فيلا</option><option>شقة فندقية</option></select></label>
+              <label>الحد الأقصى للسعر<input type="number" id="priceFilter" placeholder="مثال: 150" /></label>
+              <label>عدد الأشخاص<select id="guestsFilter"><option value="all">أي عدد</option><option value="2">2+</option><option value="4">4+</option><option value="6">6+</option><option value="8">8+</option><option value="10">10+</option></select></label>
+              <label>الفرز<select id="sortFilter"><option value="default">الأقرب للبحث</option><option value="price-asc">السعر من الأقل</option><option value="price-desc">السعر من الأعلى</option><option value="rating">الأعلى تقييمًا</option></select></label>
+              <label class="checkbox-row"><input type="checkbox" id="poolFilter"><span>مسبح خاص فقط</span></label>
+              <label class="checkbox-row"><input type="checkbox" id="offerFilter"><span>عروض فقط</span></label>
+              <label class="checkbox-row"><input type="checkbox" id="favoritesOnly"><span>المفضلة فقط</span></label>
+            </div>
+          </div>
+          <div class="results-bar">
+            <div id="resultsSummary">يتم تحميل النتائج...</div>
+            <div class="results-tools">
+              <button class="btn btn-secondary btn-small" id="resetFiltersBtn">إعادة ضبط</button>
+              <a class="btn btn-primary btn-small" href="#assistantBox">اسأل الذكاء الاصطناعي</a>
+            </div>
+          </div>
+          <div class="cards-grid" id="propertiesGrid"></div>
+        </div>
+      </section>
+      <section class="section alt" id="assistantBox">
+        <div class="container ai-grid">
+          <div>
+            <div class="section-head align-right" style="margin-bottom:12px;max-width:none;">
+              <span class="section-kicker">مساعد اقتراح</span>
+              <h2>لم تجد الخيار المناسب؟ صف ما تريده وسنقترح عليك الأفضل</h2>
+            </div>
+          </div>
+          <div class="ai-box glass">
+            <label>رسالتك<textarea id="aiPrompt" rows="5" placeholder="مثال: أريد مكانًا هادئًا لعائلة من 5 أشخاص في مادبا وميزانيتي 130 دينار."></textarea></label>
+            <button class="btn btn-primary btn-block" id="runAiBtn">أعطني أفضل 3 خيارات</button>
+            <div id="aiResult" class="ai-result"><div class="placeholder">التوصيات ستظهر هنا.</div></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><div class="container"><p>طشّة الأردن — صفحة العقارات التجريبية.</p></div></footer>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="properties.js"></script>
+</body>
+</html>

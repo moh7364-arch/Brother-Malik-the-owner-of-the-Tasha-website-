@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تسجيل الدخول | طشّة الأردن</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="page-shell">
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">طشّة <span>الأردن</span></a>
+    <button class="mobile-toggle" id="mobileToggle">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="index.html" data-nav>الرئيسية</a>
+      <a href="properties.html" data-nav>العقارات</a>
+      <a href="bookings.html" data-nav>الحجوزات</a>
+      <a href="owner-dashboard.html" data-nav>لوحة المالك</a>
+      <a href="login.html" data-nav>تسجيل الدخول</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="container auth-shell">
+    <div class="auth-side">
+      <span class="section-kicker" style="background:rgba(255,255,255,.16);color:#fff;">بوابة الدخول</span>
+      <h1 style="margin-top:14px;">تجربة دخول مبسطة للعميل أو مالك العقار</h1>
+      <p>هذه الصفحة تجريبية، والغرض منها توضيح كيف يمكن تقسيم المسار بين المستخدم العادي ومالك العقار داخل نفس الموقع.</p>
+      <div class="summary-list" style="margin-top:20px;color:#fff;">
+        <div class="summary-item" style="border-color:rgba(255,255,255,.15);"><span>دخول العميل</span><strong>تصفح + حجز + مفضلة</strong></div>
+        <div class="summary-item" style="border-color:rgba(255,255,255,.15);"><span>دخول المالك</span><strong>لوحة + طلبات + إضافة عقار</strong></div>
+      </div>
+    </div>
+    <div class="auth-panel panel">
+      <h2>تسجيل دخول تجريبي</h2>
+      <p style="margin-bottom:16px;">اختر الدور فقط، وسيتم حفظه محليًا داخل المتصفح.</p>
+      <form id="loginForm" class="form-grid" style="grid-template-columns:1fr;">
+        <label>الاسم الكامل<input name="fullName" required placeholder="مثال: خالد محمد"></label>
+        <label>البريد الإلكتروني<input type="email" name="email" required placeholder="name@example.com"></label>
+        <label>نوع الحساب<select name="role"><option value="customer">عميل</option><option value="owner">مالك عقار</option></select></label>
+        <button class="btn btn-primary btn-block" type="submit">الدخول</button>
+      </form>
+      <div id="loginMsg"></div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container"><p>طشّة الأردن — صفحة دخول تجريبية.</p></div></footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="login.js"></script>
+</body>
+</html>

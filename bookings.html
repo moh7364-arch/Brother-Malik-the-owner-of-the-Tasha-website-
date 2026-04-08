@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الحجوزات | طشّة الأردن</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="page-shell">
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">طشّة <span>الأردن</span></a>
+    <button class="mobile-toggle" id="mobileToggle">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="index.html" data-nav>الرئيسية</a>
+      <a href="properties.html" data-nav>العقارات</a>
+      <a href="bookings.html" data-nav>الحجوزات</a>
+      <a href="owner-dashboard.html" data-nav>لوحة المالك</a>
+      <a href="login.html" data-nav>تسجيل الدخول</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">الرئيسية</a><span>/</span><span>الحجوزات</span></div>
+      <div class="section-head align-right" style="margin-bottom:18px;max-width:none;"><span class="section-kicker">حجوزات المستخدم</span><h1 style="font-size:2.3rem;">صفحة الحجوزات التجريبية</h1><p>يتم حفظ الحجوزات محليًا داخل المتصفح، مع حالة الحجز والمبلغ ونوع الدفع.</p></div>
+      <div id="bookingsWrap"></div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container"><p>طشّة الأردن — صفحة الحجوزات.</p></div></footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="bookings.js"></script>
+</body>
+</html>

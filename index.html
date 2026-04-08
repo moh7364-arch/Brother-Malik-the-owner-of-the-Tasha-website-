@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>طشّة الأردن | منصة حجز عقاري ذكية</title>
+  <meta name="description" content="نسخة تجريبية شبه جاهزة لمنصة طشّة في الأردن، مع عقارات وأسعار ومفضلة وحجوزات ومساعد ذكاء اصطناعي." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">طشّة <span>الأردن</span></a>
+        <button class="mobile-toggle" id="mobileToggle">☰</button>
+        <nav class="nav" id="mainNav">
+          <a href="index.html" data-nav>الرئيسية</a>
+          <a href="properties.html" data-nav>العقارات</a>
+          <a href="bookings.html" data-nav>الحجوزات</a>
+          <a href="owner-dashboard.html" data-nav>لوحة المالك</a>
+          <a href="login.html" data-nav>تسجيل الدخول</a>
+        </nav>
+        <div class="nav-cta">
+          <a href="properties.html" class="btn btn-secondary btn-small">المفضلة <span data-favorites-count>0</span></a>
+          <a href="bookings.html" class="btn btn-primary btn-small">حجوزاتي <span data-bookings-count>0</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">نسخة Demo جاهزة للرفع على GitHub</span>
+            <h1>استأجر مزرعة، شاليه، فيلا، أو شقة فندقية داخل الأردن بمساعدة ذكاء اصطناعي عملي</h1>
+            <p>
+              هذه النسخة التجريبية مبنية لتكون قريبة من المنتج الفعلي: عقارات حقيقية بصياغة واقعية، صفحات متعددة،
+              حجز تجريبي، مفضلة، لوحة مالك، ومساعد ذكي يقترح لك أفضل الخيارات حسب الميزانية والمدينة وعدد الأشخاص.
+            </p>
+            <div class="hero-actions">
+              <a href="properties.html" class="btn btn-primary">استعراض العقارات</a>
+              <a href="#ai" class="btn btn-accent">جرّب الذكاء الاصطناعي</a>
+            </div>
+            <div class="quick-badges">
+              <span>عقارات في عمّان والعقبة والبحر الميت وجرش</span>
+              <span>تجربة عربية RTL</span>
+              <span>حفظ محلي للمفضلة والحجوزات</span>
+            </div>
+          </div>
+          <div class="hero-panel glass">
+            <div class="hero-panel-grid">
+              <div class="hero-highlight">
+                <div>
+                  <strong style="font-size:1.4rem;display:block;margin-bottom:8px;">مساعد حجز ذكي</strong>
+                  <p>اكتب مثلًا: معي 120 دينار وأريد مزرعة عائلية في جرش فيها مسبح.</p>
+                </div>
+                <div class="mini-kpi">
+                  <div><strong>18+</strong><span>عقار تجريبي</span></div>
+                  <div><strong>8</strong><span>مدن ومناطق</span></div>
+                  <div><strong>30%</strong><span>عربون افتراضي</span></div>
+                  <div><strong>24/7</strong><span>مساعد ذكي</span></div>
+                </div>
+              </div>
+              <div class="hero-search">
+                <form id="quickSearchForm" class="form-grid compact">
+                  <label>المدينة
+                    <select id="quickCity">
+                      <option value="">كل المدن</option>
+                      <option>عمّان</option>
+                      <option>العقبة</option>
+                      <option>البحر الميت</option>
+                      <option>جرش</option>
+                      <option>إربد</option>
+                      <option>مادبا</option>
+                    </select>
+                  </label>
+                  <label>الميزانية
+                    <input id="quickBudget" type="number" placeholder="مثال: 120" />
+                  </label>
+                  <label>عدد الأشخاص
+                    <input id="quickGuests" type="number" placeholder="مثال: 4" />
+                  </label>
+                  <label style="justify-content:end;">
+                    <span style="visibility:hidden">بحث</span>
+                    <button class="btn btn-primary btn-block" type="submit">اعرض الأنسب</button>
+                  </label>
+                </form>
+                <div class="alert">يمكنك أيضًا البحث من صفحة العقارات، أو سؤال المساعد الذكي مباشرة.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">ماذا أضفنا في هذه النسخة؟</span>
+            <h2>موقع تجريبي غني بالوظائف الرئيسية</h2>
+            <p>تم توسيع النسخة لتشمل الصفحات والوظائف التي طلبتها لتكون أقرب إلى مشروع قابل للعرض والتطوير.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card"><h3>صفحة عقارات كاملة</h3><p>فلترة حسب المدينة والنوع والسعر وعدد الضيوف مع مفضلة وبحث نصي.</p></article>
+            <article class="feature-card"><h3>صفحة تفاصيل مستقلة</h3><p>صور متعددة، خدمات، مواصفات، ملخص سعر، ونموذج حجز مباشر.</p></article>
+            <article class="feature-card"><h3>صفحة حجوزات</h3><p>عرض الحجوزات المحفوظة محليًا مع إمكانية الإلغاء التجريبي.</p></article>
+            <article class="feature-card"><h3>لوحة مالك عقار</h3><p>إحصاءات، طلبات حجز، وإضافة عقار جديد تجريبيًا من داخل الموقع.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">عقارات مختارة</span>
+            <h2>أمثلة على العقارات داخل النسخة التجريبية</h2>
+          </div>
+          <div class="cards-grid" id="featuredGrid"></div>
+        </div>
+      </section>
+
+      <section class="section alt" id="ai">
+        <div class="container ai-grid">
+          <div>
+            <div class="section-head align-right">
+              <span class="section-kicker">الذكاء الاصطناعي</span>
+              <h2>مساعد توصية يفهم اللغة الطبيعية</h2>
+              <p>المساعد هنا Demo ذكي داخل JavaScript، لكنه مصمم ليحاكي فكرة المنتج: فهم الميزانية، الموقع، عدد الأشخاص، ونوع المناسبة.</p>
+            </div>
+            <div class="chip-row">
+              <button class="sample-chip">معي 100 دينار وأريد شاليه لشخصين في العقبة</button>
+              <button class="sample-chip">أريد مزرعة عائلية في عمّان فيها مسبح</button>
+              <button class="sample-chip">أريد مكانًا هادئًا قرب البحر الميت</button>
+              <button class="sample-chip">أبحث عن أفضل قيمة مقابل السعر لعائلة من 6 أشخاص</button>
+            </div>
+          </div>
+          <div class="ai-box glass">
+            <label>رسالتك
+              <textarea id="aiPrompt" rows="6" placeholder="مثال: معي 140 دينار وأريد فيلا أو مزرعة مناسبة لعائلة من 6 أشخاص في عمّان مع مسبح خاص."></textarea>
+            </label>
+            <button id="runAiBtn" class="btn btn-primary btn-block">إعطاء اقتراحات ذكية</button>
+            <div class="ai-result" id="aiResult"><div class="placeholder">ستظهر هنا أفضل التوصيات مع سبب اختيار كل عقار.</div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">آلية الاستخدام</span>
+            <h2>من البحث حتى الحجز في 4 خطوات</h2>
+          </div>
+          <div class="steps-grid">
+            <div class="step-card"><span class="badge accent">1</span><h3>ابحث أو صف ما تريد</h3><p>باستخدام الفلاتر أو الكتابة بلغة طبيعية.</p></div>
+            <div class="step-card"><span class="badge accent">2</span><h3>راجع أفضل الخيارات</h3><p>مع صور وأسعار وسعة وخدمات وموقع تقريبي.</p></div>
+            <div class="step-card"><span class="badge accent">3</span><h3>افتح التفاصيل</h3><p>وشاهد معرض الصور والمواصفات وسياسة الحجز.</p></div>
+            <div class="step-card"><span class="badge accent">4</span><h3>أكمل الحجز</h3><p>تجريبيًا مع خيار الدفع الكامل أو العربون.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">آراء العملاء</span>
+            <h2>نصوص تجريبية لتعكس تجربة استخدام واقعية</h2>
+          </div>
+          <div class="testimonials-grid">
+            <article class="testimonial"><h3>تجربة سهلة جدًا</h3><p>أعجبني أنني استطعت معرفة ما الذي يناسب ميزانيتي بسرعة، خاصة مع اقتراحات الذكاء الاصطناعي.</p><strong>سارة - عمّان</strong></article>
+            <article class="testimonial"><h3>قريب من التطبيق الفعلي</h3><p>النسخة التجريبية واضحة وتشرح كيف يمكن أن تعمل تجربة الحجز من البداية للنهاية.</p><strong>معاذ - جرش</strong></article>
+            <article class="testimonial"><h3>المفضلة والحجز ممتازان</h3><p>أضفت أكثر من خيار للمفضلة ثم رجعت للحجز من صفحة الحجوزات بسهولة.</p><strong>ليان - العقبة</strong></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">الأسئلة الشائعة</span>
+            <h2>أسئلة سريعة عن هذه النسخة</h2>
+          </div>
+          <div class="dashboard-grid">
+            <details class="faq-card"><summary>هل الموقع مرتبط بقاعدة بيانات حقيقية؟</summary><p>لا، هذه نسخة Frontend تجريبية. البيانات محفوظة محليًا داخل المتصفح باستخدام Local Storage.</p></details>
+            <details class="faq-card"><summary>هل يمكن رفعه على GitHub Pages؟</summary><p>نعم، كل الملفات Static وجاهزة للرفع مباشرة.</p></details>
+            <details class="faq-card"><summary>هل الذكاء الاصطناعي حقيقي؟</summary><p>هو نموذج تجريبي داخل JavaScript لمحاكاة تجربة التوصية الذكية، ويمكن لاحقًا ربطه بـ API فعلي.</p></details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>طشّة الأردن</h4>
+          <p>موقع تجريبي متقدم يعكس فكرة التطبيق العقاري الذكي في الأردن، مع وظائف متعددة وقابلية للتوسعة.</p>
+        </div>
+        <div>
+          <h4>روابط</h4>
+          <div class="link-list">
+            <a href="properties.html">العقارات</a>
+            <a href="bookings.html">الحجوزات</a>
+            <a href="owner-dashboard.html">لوحة المالك</a>
+          </div>
+        </div>
+        <div>
+          <h4>معلومة مهمة</h4>
+          <p>هذه النسخة لأغراض العرض والتجربة والتطوير الأولي قبل ربط الـ Backend والذكاء الاصطناعي الحقيقي.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>

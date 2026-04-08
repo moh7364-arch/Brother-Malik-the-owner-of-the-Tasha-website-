@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة المالك | طشّة الأردن</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="page-shell">
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">طشّة <span>الأردن</span></a>
+    <button class="mobile-toggle" id="mobileToggle">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="index.html" data-nav>الرئيسية</a>
+      <a href="properties.html" data-nav>العقارات</a>
+      <a href="bookings.html" data-nav>الحجوزات</a>
+      <a href="owner-dashboard.html" data-nav>لوحة المالك</a>
+      <a href="login.html" data-nav>تسجيل الدخول</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">الرئيسية</a><span>/</span><span>لوحة المالك</span></div>
+      <div class="section-head align-right" style="margin-bottom:18px;max-width:none;"><span class="section-kicker">واجهة مالك العقار</span><h1 style="font-size:2.3rem;">لوحة إدارة تجريبية للمالك</h1><p>إحصاءات، طلبات حجز، وقسم لإضافة عقار جديد داخل النسخة الحالية.</p></div>
+      <div class="kpi-grid" id="kpiGrid"></div>
+      <div class="owner-panels">
+        <div class="dashboard-card panel" style="padding:22px;">
+          <div class="tabs">
+            <button class="tab-btn active" data-tab="requests">طلبات الحجز</button>
+            <button class="tab-btn" data-tab="listings">عقاراتي</button>
+          </div>
+          <div id="requestsTab"></div>
+          <div id="listingsTab" class="hidden"></div>
+        </div>
+        <div class="dashboard-card panel" style="padding:22px;">
+          <h3>إضافة عقار جديد</h3>
+          <p style="margin-bottom:12px;">يمكنك هنا محاكاة إضافة عقار جديد، وسيظهر مباشرة داخل صفحة العقارات ولوحة المالك.</p>
+          <form id="ownerForm" class="form-grid" style="grid-template-columns:1fr;">
+            <label>اسم العقار<input name="name" required></label>
+            <label>المدينة<select name="city"><option>عمّان</option><option>العقبة</option><option>البحر الميت</option><option>جرش</option><option>إربد</option><option>مادبا</option><option>السلط</option><option>عجلون</option></select></label>
+            <label>النوع<select name="type"><option>مزرعة</option><option>شاليه</option><option>فيلا</option><option>شقة فندقية</option></select></label>
+            <label>السعر لليلة<input type="number" name="price" required></label>
+            <label>السعة<input type="number" name="guests" required></label>
+            <label>المساحة<input name="area" placeholder="مثال: 300 م²"></label>
+            <label>الموقع<input name="location" placeholder="مثال: غرب عمّان"></label>
+            <label>الوصف<textarea name="description" rows="4"></textarea></label>
+            <label>الخدمات (افصل بينها بفاصلة)<input name="amenities" placeholder="مسبح, واي فاي, شواء"></label>
+            <label>رابط الصورة<input name="image" value="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80"></label>
+            <label class="checkbox-row"><input type="checkbox" name="pool"><span>يوجد مسبح</span></label>
+            <label class="checkbox-row"><input type="checkbox" name="offer"><span>يوجد عرض خاص</span></label>
+            <button class="btn btn-primary btn-block" type="submit">حفظ العقار</button>
+          </form>
+          <div id="ownerFormMsg"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container"><p>طشّة الأردن — لوحة مالك تجريبية.</p></div></footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="owner.js"></script>
+</body>
+</html>
